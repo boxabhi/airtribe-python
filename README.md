@@ -1,5 +1,4 @@
 # Food Delivery System
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/boxabhi/airtribe-python)
 
 This repository contains a command-line food delivery application built with Python. It is designed to demonstrate Object-Oriented Programming (OOP) concepts and SOLID principles through a practical, layered architecture.
 
